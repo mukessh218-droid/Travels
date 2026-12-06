@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset
+  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+>
+  <url>
+    <loc>https://yelagiritravels.com/</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://yelagiritravels.com/images/yelagiri-mountain-road.webp</image:loc>
+      <image:title>Yelagiri Travels - Scenic Yelagiri Hills Mountain Road, Tamil Nadu</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://yelagiritravels.com/images/car-swift.webp</image:loc>
+      <image:title>Maruti Suzuki Swift - Yelagiri Car Rental and Taxi Service</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://yelagiritravels.com/images/car-innova.webp</image:loc>
+      <image:title>Toyota Innova - Family Cab Service in Yelagiri</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://yelagiritravels.com/images/car-innova-crysta.webp</image:loc>
+      <image:title>Toyota Innova Crysta - Outstation Taxi Service in Yelagiri</image:title>
+    </image:image>
+  </url>
+</urlset>
