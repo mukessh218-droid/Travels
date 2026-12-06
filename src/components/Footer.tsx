@@ -18,13 +18,13 @@ export const Footer: React.FC = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 lg:gap-8">
           {/* Brand & Introduction */}
           <div className="lg:col-span-4">
-            <a href="#home" aria-label="Yelagiri Travels Top">
+            <a href="#home" aria-label="Yelagiri Hills Cab Services Top">
               <BrandLogo variant="light" />
             </a>
             <p className="mt-5 max-w-md text-sm leading-relaxed text-[#C8D6CB]">
-              Founded by {BUSINESS_INFO.founder} in {BUSINESS_INFO.established}, Yelagiri Travels
-              is committed to comfortable, reliable and affordable air-conditioned transportation
-              from Athanavoor, Yelagiri Hills.
+              Founded by {BUSINESS_INFO.founder} in {BUSINESS_INFO.established},{' '}
+              {BUSINESS_INFO.name} is committed to comfortable, reliable and affordable
+              air-conditioned transportation from Athanavoor, Yelagiri Hills.
             </p>
             <div className="mt-5 inline-flex items-center gap-2 text-xs font-medium text-[#D6B87C]">
               <MapPin className="h-4 w-4 shrink-0" aria-hidden="true" />
@@ -100,7 +100,7 @@ export const Footer: React.FC = () => {
               <li className="pt-2">
                 <a
                   href={buildWhatsAppUrl(
-                    'Hello Yelagiri Travels, I would like to enquire about your vehicles and travel services. Please share the available options.'
+                    'Hello Yelagiri Hills Cab Services, I would like to enquire about your vehicles and travel services. Please share the available options.'
                   )}
                   target="_blank"
                   rel="noopener noreferrer"

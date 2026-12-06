@@ -71,7 +71,7 @@ export const AboutSection: React.FC = () => {
             <div className="inline-flex items-center gap-3">
               <span className="h-[1.5px] w-8 bg-[#C8A86B]" />
               <span className="text-xs font-semibold uppercase tracking-[0.24em] text-[#5E7D6B]">
-                About Yelagiri Travels
+                About Yelagiri Hills Cab Services
               </span>
             </div>
 

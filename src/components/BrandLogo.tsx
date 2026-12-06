@@ -137,18 +137,18 @@ export const BrandLogo: React.FC<BrandLogoProps> = ({
 
       <span className="flex flex-col leading-none">
         <span
-          className={`font-display font-bold tracking-[0.18em] uppercase ${
-            compact ? 'text-lg sm:text-xl' : 'text-xl sm:text-[1.45rem]'
+          className={`font-display font-bold tracking-[0.14em] uppercase whitespace-nowrap ${
+            compact ? 'text-base sm:text-lg' : 'text-lg sm:text-[1.35rem]'
           } ${primaryText}`}
         >
-          YELAGIRI
+          YELAGIRI HILLS
         </span>
-        <span className="mt-1 flex items-center gap-2">
+        <span className="mt-1 flex items-center gap-2 whitespace-nowrap">
           <span className="h-[1px] w-3.5 bg-[#C8A86B]" />
           <span
-            className={`text-[10px] font-semibold tracking-[0.3em] uppercase ${secondaryText}`}
+            className={`text-[10px] font-semibold tracking-[0.22em] uppercase ${secondaryText}`}
           >
-            Travels · 1998
+            Cab Services · 1998
           </span>
         </span>
       </span>

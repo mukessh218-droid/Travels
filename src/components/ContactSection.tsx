@@ -28,7 +28,7 @@ export const ContactSection: React.FC = () => {
   const handleWhatsAppSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     const parts = [
-      'Hello Yelagiri Travels,',
+      'Hello Yelagiri Hills Cab Services,',
       `Enquiry: ${selectedRoute}`,
       customerName.trim() ? `Name: ${customerName.trim()}` : '',
       travelNotes.trim() ? `Details: ${travelNotes.trim()}` : '',
@@ -97,7 +97,7 @@ export const ContactSection: React.FC = () => {
                         </a>
                         <a
                           href={buildWhatsAppUrl(
-                            'Hello Yelagiri Travels, I would like to enquire about transportation.',
+                            'Hello Yelagiri Hills Cab Services, I would like to enquire about transportation.',
                             idx
                           )}
                           target="_blank"
@@ -169,7 +169,7 @@ export const ContactSection: React.FC = () => {
               </h3>
               <p className="mt-2 text-sm text-[#4A6856] leading-relaxed">
                 Select your route or pickup requirement below and connect straight with Yelagiri
-                Travels on WhatsApp.
+                Hills Cab Services on WhatsApp.
               </p>
 
               <form onSubmit={handleWhatsAppSubmit} className="mt-7 space-y-5">

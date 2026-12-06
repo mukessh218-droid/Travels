@@ -68,6 +68,27 @@ export const WhyChooseUs: React.FC = () => {
             </article>
           ))}
         </div>
+
+        <div className="mt-10 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-sm font-medium text-[#4A6856]">
+          <a
+            href="#vehicles"
+            className="font-semibold text-[#112A21] underline decoration-[#C8A86B] decoration-2 underline-offset-4 hover:text-[#4A6856] transition-colors"
+          >
+            Browse Yelagiri Car Rental Fleet →
+          </a>
+          <a
+            href="#travel-services"
+            className="font-semibold text-[#112A21] underline decoration-[#C8A86B] decoration-2 underline-offset-4 hover:text-[#4A6856] transition-colors"
+          >
+            Explore Taxi Services →
+          </a>
+          <a
+            href="#contact"
+            className="font-semibold text-[#112A21] underline decoration-[#C8A86B] decoration-2 underline-offset-4 hover:text-[#4A6856] transition-colors"
+          >
+            Contact 24/7 Cab Desk →
+          </a>
+        </div>
       </div>
     </section>
   );

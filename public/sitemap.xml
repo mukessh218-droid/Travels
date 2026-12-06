@@ -10,11 +10,11 @@
     <priority>1.0</priority>
     <image:image>
       <image:loc>https://yelagiritravels.com/images/yelagiri-mountain-road.webp</image:loc>
-      <image:title>Yelagiri Travels - Scenic Yelagiri Hills Mountain Road, Tamil Nadu</image:title>
+      <image:title>Yelagiri Hills Cab Services (Yelagiri Travels) - Yelagiri Hills Mountain Road</image:title>
     </image:image>
     <image:image>
       <image:loc>https://yelagiritravels.com/images/car-swift.webp</image:loc>
-      <image:title>Maruti Suzuki Swift - Yelagiri Car Rental and Taxi Service</image:title>
+      <image:title>Maruti Suzuki Swift - Yelagiri Car Rental and Sightseeing Taxi</image:title>
     </image:image>
     <image:image>
       <image:loc>https://yelagiritravels.com/images/car-innova.webp</image:loc>
@@ -22,7 +22,23 @@
     </image:image>
     <image:image>
       <image:loc>https://yelagiritravels.com/images/car-innova-crysta.webp</image:loc>
-      <image:title>Toyota Innova Crysta - Outstation Taxi Service in Yelagiri</image:title>
+      <image:title>Toyota Innova Crysta - Yelagiri Outstation Taxi Service</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://yelagiritravels.com/images/cat-economy.webp</image:loc>
+      <image:title>Economy Cars - Affordable Taxi Service in Yelagiri</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://yelagiritravels.com/images/cat-hatchback.webp</image:loc>
+      <image:title>Hatchback Cars - Yelagiri Sightseeing Taxi</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://yelagiritravels.com/images/cat-muv.webp</image:loc>
+      <image:title>MUV Family Vehicles - Yelagiri Hills Cab Services</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://yelagiritravels.com/images/cat-on-request.webp</image:loc>
+      <image:title>Group Travel Vehicles Available on Request - Yelagiri Travels</image:title>
     </image:image>
   </url>
 </urlset>

@@ -37,7 +37,7 @@ export function App() {
           </a>
           <a
             href={buildWhatsAppUrl(
-              'Hello Yelagiri Travels, I would like to enquire about your vehicles and travel services. Please share the available options.'
+              'Hello Yelagiri Hills Cab Services, I would like to enquire about your vehicles and travel services. Please share the available options.'
             )}
             target="_blank"
             rel="noopener noreferrer"

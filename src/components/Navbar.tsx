@@ -53,7 +53,7 @@ export const Navbar: React.FC = () => {
         <a
           href="#home"
           className="rounded-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-[#C8A86B]"
-          aria-label="Yelagiri Travels Home"
+          aria-label="Yelagiri Hills Cab Services Home"
         >
           <BrandLogo variant={scrolled ? 'dark' : 'light'} compact />
         </a>
@@ -152,7 +152,7 @@ export const Navbar: React.FC = () => {
             </a>
             <a
               href={buildWhatsAppUrl(
-                'Hello Yelagiri Travels, I would like to enquire about your transportation services.'
+                'Hello Yelagiri Hills Cab Services, I would like to enquire about your transportation services.'
               )}
               target="_blank"
               rel="noopener noreferrer"
