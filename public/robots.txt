@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://yelagiritravels.com/sitemap.xml
+Sitemap: https://yelagirihillscabservices.vercel.app/sitemap.xml
